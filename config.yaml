@@ -1,0 +1,6 @@
+paths:
+  base : "/Users/alexandra/Desktop/Spores/ARO_Germination_Paper_Code/"
+  results_dir : '/Users/alexandra/Desktop/Spores/ARO_Germination_Paper_Code/results/'
+  data_dir : '/Users/alexandra/Desktop/Spores/ARO_Germination_Paper_Code/data/'
+  figures_dir : '/Users/alexandra/Desktop/Spores/ARO_Germination_Paper_Code/figures/'
+  
